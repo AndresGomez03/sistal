@@ -1,0 +1,135 @@
+/* CSS Document */
+
+.tabla {
+font-family: BCH Beta Light, BCH Beta Light, BCH Beta Light, BCH Beta Light, ;
+font-size:12px;
+text-align:center;
+/*width: 84%; */
+}
+
+.tabla th {
+padding: 5px;
+font-size: 16px;
+background-color: #336699;
+background-repeat: repeat-x;
+color: #FFFFFF;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #336699;
+border-bottom-color: #FFFFFF;
+font-family: BCH Beta Light, BCH Beta Light;
+text-transform: uppercase;
+}
+
+.tabla .modo1 {
+font-size: 12px;
+font-weight:bold;
+background-color: #FFFFFF;
+background-repeat: repeat-x;
+color: #FFFFFF;
+font-family: BCH Beta Light, BCH Beta Light;
+}
+.tabla .modo1 td {
+padding: 5px;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #FFFFFF;
+border-bottom-color: #FFFFFF;
+text-align:center;
+}
+
+.tabla .modo1 th {
+background-position: left top;
+font-size: 12px;
+font-weight:bold;
+font-color: #FFFFFF;
+text-align:center;
+background-color: #336699;
+background-repeat: repeat-x;
+color: #FFFFFF;
+font-family: BCH Beta Light, BCH Beta Light;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #FFFFFF;
+border-bottom-color: #FFFFFF;
+}
+
+.tabla .modo2 {
+font-size: 12px;
+font-weight:bold;
+background-color: #66666;
+background-repeat: repeat-x;
+color: #336699;
+font-family: BCH Beta Light, BCH Beta Light;
+text-align:center;
+}
+.tabla .modo2 td {
+padding: 5px;
+background-color: #FFFFFF;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #FFFFFF;  /* color borde tabla variables */
+border-bottom-color: #FFFFFF; /* color borde tabla variables */
+}
+.tabla .modo2 th {
+background-position: left top;
+font-size: 12px;
+font-weight:bold;
+background-color: #336699;
+background-repeat: repeat-x;
+color: #336699;
+font-family: BCH Beta Light, BCH Beta Light;
+text-align:center;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #336699;
+border-bottom-color: #336699;
+}
+
+
+.tabla .modo3 {
+font-size: 12px;
+font-weight:bold;
+background-color: ##FFFFFF ;
+background-repeat: repeat-x;
+color: #336699;
+font-family: BCH Beta Light, BCH Beta Light;
+}
+.tabla .modo3 td {
+padding: 5px;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #336699;
+border-bottom-color: #336699;
+text-align:center;
+}
+
+.tabla .modo3 th {
+background-image: url(fondo_tr01a.png);
+background-position: left top;
+font-size: 12px;
+font-weight:bold;
+text-align:center;
+background-color: ##FFFFFF;
+background-repeat: repeat-x;
+color: #336699;
+font-family: BCH Beta Light, BCH Beta Light;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #336699;
+border-bottom-color: #336699;
+}

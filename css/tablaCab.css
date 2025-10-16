@@ -1,0 +1,106 @@
+/* CSS Document */
+
+.tabla {
+font-family: Verdana, Arial, Helvetica, sans-serif;
+font-size:12px;
+text-align: center;
+width: 100%;
+}
+
+
+.tabla th {
+padding: 5px;
+font-size: 16px;
+background-color: #83aec0;
+/* background-image:url(../img/tablaCab/fondo_th.png); */
+background-image:url(fondo_th.png); 
+background-repeat: repeat-x;
+color: #FFFFFF;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #558FA6;
+border-bottom-color: #558FA6;
+font-family: Ã¢â‚¬Å“Trebuchet MSÃ¢â‚¬Â, Arial;
+/* text-transform: uppercase;*/
+}
+
+.tabla .modo1 {
+font-size: 12px;
+font-weight:bold;
+background-color: #e2ebef;
+/*background-image: url(../img/tablaCab/fondo_tr01.png);*/
+background-image: url(fondo_tr01.png);
+background-repeat: repeat-x;
+color: #34484E;
+font-family: Ã¢â‚¬Å“Trebuchet MSÃ¢â‚¬Â, Arial;
+}
+.tabla .modo1 td {
+padding: 5px;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #A4C4D0;
+border-bottom-color: #A4C4D0;
+text-align:center;
+}
+
+.tabla .modo1 th {
+/*background-image:url(../img/fondo_tr01.png) */
+ background-image: url(fondo_tr01a.png);
+background-position: left top;
+font-size: 12px;
+font-weight:bold;
+text-align: left;
+background-color: #e2ebef;
+background-repeat: repeat-x;
+color: #34484E;
+font-family: Ã¢â‚¬Å“Trebuchet MSÃ¢â‚¬Â, Arial;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #A4C4D0;
+border-bottom-color: #A4C4D0;
+}
+
+.tabla .modo2 {
+font-size: 12px;
+font-weight:bold;
+background-color: #EFEFEF;
+/*background-image: url(../img/tablaCab/fondo_tr02.png);*/
+   background-image: url(fondo_tr02.png); 
+background-repeat: repeat-x;
+color: #990000;
+font-family: Ã¢â‚¬Å“Trebuchet MSÃ¢â‚¬Â, Arial;
+text-align:left;
+}
+.tabla .modo2 td {
+padding: 5px;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #999999; /* color borde derecho  */
+border-bottom-color: #99999;/* color borde abajo  */
+}
+.tabla .modo2 th {
+/*background-image: url(../img/tablaCab/fondo_tr02.png);*/
+background-image: url(fondo_tr02.png);
+background-position: left top;
+font-size: 12px;
+font-weight:bold;
+background-color: #fdfdf1;
+background-repeat: repeat-x;
+color: #990000;
+font-family: Ã¢â‚¬Å“Trebuchet MSÃ¢â‚¬Â, Arial;
+text-align:left;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-right-style: solid;
+border-bottom-style: solid;
+border-right-color: #EBE9BC;
+border-bottom-color: #EBE9BC;
+}

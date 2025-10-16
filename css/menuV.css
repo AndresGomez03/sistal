@@ -1,0 +1,58 @@
+/* CSS Document */
+
+body {
+	font-family: BCH Beta Light, BCH Beta Light, BCH Beta Light, BCH Beta Light;
+	margin: 0;
+	font-size: 80%;
+	font-weight: bold;
+	background: #FFF;
+	}
+
+h2 {
+	font: bold 14px BCH Beta Light, BCH Beta Light, BCH Beta Light, BCH Beta Light;
+	color: #000;
+	margin: 0px;
+	padding: 0px 0px 0px 15px;
+}
+	
+ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	}
+
+img {
+    border: none;
+} 
+
+/*- Menu 7--------------------------- */
+	
+#menu7 {
+	width: 150px;
+	margin: 10px;
+	}
+	
+#menu7 li a {
+	height: 32px;
+  	voice-family: "\"}\""; 
+  	voice-family: inherit;
+  	height: 24px;
+	text-decoration: none;
+	}	
+	
+#menu7 li a:link, #menu7 li a:visited {
+	color: #000;
+	display: block;
+	background:  url(../img/menuV/menu8.gif);
+	padding: 8px 0 0 30px;
+	}
+	
+#menu7 li a:hover, #menu7 li #current {
+       color: #FFF;
+       background:  url(../img/menuV/menu8.gif) 0 -32px;
+       padding: 8px 0 0 30px;
+       }		
+  .Estilo1 {
+	color: #FFFFFF;
+	font-weight: bold;
+}

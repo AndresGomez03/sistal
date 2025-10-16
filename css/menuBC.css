@@ -1,0 +1,57 @@
+/* CSS Document */
+
+#flyout_menu {
+	font-weight: 600;
+	width: 180px; }/*ancho menu*/
+
+#flyout_menu ul, li {
+  list-style: none;
+  margin: 0;
+  padding: 0; 
+}
+
+#flyout_menu ul li.hover,
+#flyout_menu ul li:hover { position: relative; z-index: 599; }
+
+#flyout_menu ul ul{
+	visibility: hidden;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	z-index: 598;
+}
+
+#flyout_menu ul li:hover > ul { visibility: visible; }
+
+#flyout_menu ul ul { top: 0; left: 100%; }
+
+#flyout_menu span, #flyout_menu a {
+	display: inline-block;
+	font-family: BCH Beta Light, BCH Beta Light, BCH Beta Light;
+	font-size: 15px;
+	text-decoration: none; }
+
+#flyout_menu li { 
+	background:  url(../img/menuV/menuBC.png); /*color menu*/
+	border-bottom: 4px solid #FFFFFF; }
+	
+#flyout_menu li:hover, #flyout_menu li.active { background: #cccccc; }/*color fondo menu*/
+
+#flyout_menu a {
+    color: #FFFFFF;
+    line-height: 100%;
+    padding: 5px 8px 6px 28px;
+    width: 195px;
+    
+     }/*ancho link sub menu*/
+
+#flyout_menu ul ul li {
+	background: #939598;/* background:  url(../img/menuV/menuBC.png); */    /*color sub menu*/
+	border-bottom: 4px solid #FFFFFF; 
+
+	}    /*color borde bajo sub menu*/
+
+#flyout_menu ul ul li:hover { 
+background: #cccccc;
+
+ } /*color fondo sub menu*/
